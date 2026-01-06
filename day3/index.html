@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chrome dev Tools</title>
+    <style>
+      body {
+        background-color: #5e686c;
+      }
+      button {
+        background-color: #295bd7;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Chrome dev Tools</h1>
+    <button onclick="callsomething()">Greet</button>
+    <button onclick="Logwarning()">log warning</button>
+    <button onclick="logerrror()">Log error</button>
+    <button onclick="table()">Log Table</button>
+    <button onclick="logTable()">Log Group</button>
+    <h3 class="time">
+    </h3>
+    <script src="script.js"></script>
+    <script>
+      // console.log("hello");
+
+      function callsomething() {
+        const a =100;
+        b()
+      }
+      function b(){
+        const c =100;
+        d()
+      }
+      function d(){
+        const e=100;
+        f()
+      }
+      function f(){
+        console.log("Done !"); 
+        
+      }
+      function Logwarning() {
+        console.warn("There is a error ");
+        let time=new Date.toLocaleString()
+        console.log(time);
+        
+      }
+
+      function logerrror() {
+        console.error("There is a errro in the code ");
+      }
+      function table() {
+        console.table([
+          {
+            firstName: "Yash",
+            lastName: "Mandhare",
+          },
+          {
+            firstName: "om",
+            lastName: "Harsh",
+          },
+          {
+            firstName: "LOkesh",
+            lastName: "Mandharegoku",
+            work: " Plumbing",
+          },
+        ]);
+      }
+
+      function logTable() {
+        const label = "Foods";
+        console.group(label);
+        console.info("Oats");
+        console.info("Meal 1");
+        console.info("Chicken Rice");
+        console.info("Sweet poatati ans 1 sccopo why ");
+        console.groupEnd("End hai bhai");
+        console.groupCollapsed("List");
+        const user = {
+          firstName: "Yash",
+          lastName: "Mandhare",
+        };
+        console.dir(user);
+        console.groupEnd("End hai bhai");
+      }
+    </script>
+  </body>
+</html>
